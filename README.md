@@ -9,7 +9,7 @@ This repository contains the Unity project code and implementations for novel mu
 ## 🛠 Techniques
 
 ### 1. Serial Multiselection (PinchCatcher)
-**PinchCatcher** is an interaction technique that enables fluid multi-selection by leveraging eye-gaze and hand-pinch sequentially. It allows users to continuously select and manipulate multiple targets with minimal physical fatigue.
+**PinchCatcher** is an interaction technique that enables fluid multi-selection by leveraging eye-gaze and hand-pinch sequentially. It allows users to continuously select and manipulate multiple targets with minimal physical fatigue. Details of each technique are provided below. For more in-depth information, please refer to our paper.
 
 ![Main Interaction](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/Main_Interaction.jpg?raw=true)
 
@@ -24,6 +24,7 @@ An advanced technique designed for simultaneous multi-target selection to furthe
 Check out our demonstration video to see the techniques in action:
 
 [![Demo Video](https://img.youtube.com/vi/oVrsMkHCTj0/0.jpg)](https://www.youtube.com/watch?v=oVrsMkHCTj0)
+
 *(Click the image or link above to watch the video on YouTube)*
 
 ## 📜 Citation
