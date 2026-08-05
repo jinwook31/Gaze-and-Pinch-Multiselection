@@ -1,2 +1,37 @@
 # Gaze-and-Pinch-Multiselection
-Gaze+Pinch Multiselection (Serial and Parallel Techniques)
+
+**Gaze+Pinch Multiselection (Serial and Parallel Techniques)**
+
+![PinchCatcher Technique](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/pinchcatcher.png?raw=true)
+
+This repository contains the Unity project code and implementations for novel multi-selection techniques in XR (Extended Reality) environments. By combining **Gaze** and **Pinch** gestures, our research explores intuitive and efficient ways to select multiple targets through both serial and parallel approaches.
+
+## 🛠 Techniques
+
+### 1. Serial Multiselection (PinchCatcher)
+**PinchCatcher** is an interaction technique that enables fluid multi-selection by leveraging eye-gaze and hand-pinch sequentially. It allows users to continuously select and manipulate multiple targets with minimal physical fatigue.
+* 📄 **Paper:** [PinchCatcher: Enabling Multi-selection for Gaze+Pinch (CHI 2025)](https://dl.acm.org/doi/10.1145/3706598.3713530)
+
+### 2. Parallel Multiselection
+An advanced technique designed for simultaneous multi-target selection to further boost interaction bandwidth and productivity in spatial computing.
+* 📄 **Status:** *Under Review (Soon to be published)*
+
+## 🎥 Demo Video
+
+Check out our demonstration video to see the techniques in action:
+
+[![Demo Video](https://img.youtube.com/vi/oVrsMkHCTj0/0.jpg)](https://www.youtube.com/watch?v=oVrsMkHCTj0)
+*(Click the image or link above to watch the video on YouTube)*
+
+## 📜 Citation
+
+If you use this code or find our techniques helpful in your research, please cite our paper:
+
+```bibtex
+@inproceedings{kim2025pinchcatcher,
+  title={Pinchcatcher: Enabling multi-selection for gaze+ pinch},
+  author={Kim, Jinwook and Park, Sangmin and Zhou, Qiushi and Gonzalez-Franco, Mar and Lee, Jeongmi and Pfeuffer, Ken},
+  booktitle={Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
+  pages={1--16},
+  year={2025}
+}
