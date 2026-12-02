@@ -22,7 +22,7 @@ This repository contains the Unity project code and implementations for novel mu
 
 ### 2. Parallel Multiselection (AreaCatcher)
 
-![AreaCatcher Technique](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/AreaCatcher.jpg?raw=true)
+![AreaCatcher Technique](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/AreaCatcher.png?raw=true)
 
 **AreaCatcher** is an interaction technique that enables parallel multi-selection for Gaze+Pinch, letting users select multiple targets at once by defining a selection area. A thumb-to-finger microgesture (semi-pinch, micro-tap, or middle-pinch) serves as a quasi-mode to activate area selection, while the area itself is controlled by either gaze or hand pointing. The selected targets can then be manipulated directly with standard Gaze+Pinch. For more in-depth information, please refer to our paper.
 
