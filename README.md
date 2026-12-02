@@ -40,6 +40,8 @@ Check out our demonstration video to see the techniques in action:
 
 *(Click the image or link above to watch the video on YouTube)*
 
+
+
 ## 📜 Citation
 
 If you use this code or find our techniques helpful in your research, please cite our papers:
@@ -54,9 +56,8 @@ If you use this code or find our techniques helpful in your research, please cit
 }
 
 @inproceedings{kim2027areacatcher,
-  title={{AreaCatcher}: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch},
+  title={AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch},
   author={Kim, Jinwook and Lee, Chaeeun and Surale, Hemant Bhaskar and Kang, Seokjun and Yoon, Sang Ho and Lee, Jeongmi and Pfeuffer, Ken},
-  booktitle={2027 IEEE Conference on Virtual Reality and 3D User Interfaces (VR)},
   year={2027},
   note={Conditionally accepted}
 }
