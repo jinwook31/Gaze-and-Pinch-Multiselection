@@ -18,7 +18,8 @@ This repository contains the Unity project code and implementations for novel mu
 
 * 📄 **Paper:** [PinchCatcher: Enabling Multi-selection for Gaze+Pinch (CHI 2025)](https://dl.acm.org/doi/10.1145/3706598.3713530)
 
-
+<br>
+<br>
 
 ### 2. Parallel Multiselection (AreaCatcher)
 
@@ -36,7 +37,16 @@ This repository contains the Unity project code and implementations for novel mu
 
 Check out our demonstration video to see the techniques in action:
 
-[![Demo Video](https://img.youtube.com/vi/oVrsMkHCTj0/0.jpg)](https://www.youtube.com/watch?v=oVrsMkHCTj0)
+**PinchCatcher (Serial Multiselection)**
+
+[![PinchCatcher Demo Video](https://img.youtube.com/vi/oVrsMkHCTj0/0.jpg)](https://www.youtube.com/watch?v=oVrsMkHCTj0)
+
+<br>
+
+**AreaCatcher (Parallel Multiselection)**
+
+[![AreaCatcher Demo Video](https://img.youtube.com/vi/scmn4LFC-Cg/0.jpg)](https://www.youtube.com/watch?v=scmn4LFC-Cg)
+
 
 *(Click the image or link above to watch the video on YouTube)*
 
