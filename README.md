@@ -4,6 +4,8 @@
 
 This repository contains the Unity project code and implementations for novel multi-selection techniques in XR (Extended Reality) environments. By combining **Gaze** and **Pinch** gestures, our research explores intuitive and efficient ways to select multiple targets through both serial and parallel approaches.
 
+
+
 ## 🛠 Techniques
 
 ### 1. Serial Multiselection (PinchCatcher)
@@ -16,14 +18,19 @@ This repository contains the Unity project code and implementations for novel mu
 
 * 📄 **Paper:** [PinchCatcher: Enabling Multi-selection for Gaze+Pinch (CHI 2025)](https://dl.acm.org/doi/10.1145/3706598.3713530)
 
+
+
 ### 2. Parallel Multiselection (AreaCatcher)
 
-![AreaCatcher Technique](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/parallel_tech.jpg?raw=true)
+![AreaCatcher Technique](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/AreaCatcher.jpg?raw=true)
 
 **AreaCatcher** is an interaction technique that enables parallel multi-selection for Gaze+Pinch, letting users select multiple targets at once by defining a selection area. A thumb-to-finger microgesture (semi-pinch, micro-tap, or middle-pinch) serves as a quasi-mode to activate area selection, while the area itself is controlled by either gaze or hand pointing. The selected targets can then be manipulated directly with standard Gaze+Pinch. For more in-depth information, please refer to our paper.
 
-* 📄 **Paper:** AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch (IEEE VR 2027)
-* 📄 **Status:** *Conditionally Accepted (Soon to be published)*
+![Main Interaction](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/parallel_tech.jpg?raw=true)
+
+* 📄 **Paper:** AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch - *Conditionally Accepted (Soon to be published)*
+
+
 
 ## 🎥 Demo Video
 
