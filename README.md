@@ -65,10 +65,14 @@ If you use this code or find our techniques helpful in your research, please cit
   year={2025}
 }
 
-@inproceedings{kim2027areacatcher,
+@misc{kim2026areacatcher,
   title={AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch},
   author={Kim, Jinwook and Lee, Chaeeun and Surale, Hemant Bhaskar and Kang, Seokjun and Yoon, Sang Ho and Lee, Jeongmi and Pfeuffer, Ken},
-  year={2027},
-  note={Conditionally accepted}
+  year={2026},
+  eprint={2612.05181},
+  archivePrefix={arXiv},
+  primaryClass={cs.HC},
+  doi={10.48550/arXiv.2612.05181},
+  url={https://arxiv.org/abs/2612.05181}
 }
 ```
