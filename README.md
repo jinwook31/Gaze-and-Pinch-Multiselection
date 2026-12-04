@@ -30,7 +30,7 @@ This repository contains the Unity project code and implementations for novel mu
 ![Main Interaction](https://github.com/jinwook31/Gaze-and-Pinch-Multiselection/blob/main/Figures/parallel_tech.jpg?raw=true)
 
 * 📄 **Paper:** AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch - *Conditionally Accepted (Soon to be published)*
-
+* 📄 **Arxiv:** [AreaCatcher (Arxiv Paper)](https://arxiv.org/abs/2612.05181)
 
 
 ## 🎥 Demo Video
