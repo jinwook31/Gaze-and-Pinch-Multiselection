@@ -44,8 +44,7 @@ Check out our demonstration video to see the techniques in action:
 
 **AreaCatcher (Parallel Multiselection)**
 
-[![AreaCatcher Demo Video](https://img.youtube.com/vi/scmn4LFC-Cg/0.jpg)](https://www.youtube.com/watch?v=scmn4LFC-Cg)
-
+[![AreaCatcher Demo Video](https://img.youtube.com/vi/QmJGti8PtwI/0.jpg)](https://www.youtube.com/watch?v=QmJGti8PtwI)
 
 *(Click the image or link above to watch the video on YouTube)*
 
